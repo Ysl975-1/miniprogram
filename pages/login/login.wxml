@@ -1,0 +1,23 @@
+<view class="login-wrap">
+  <view class="logo">🍱</view>
+  <view class="title">美味订餐</view>
+  <view class="subtitle">欢迎回来，请登录</view>
+  <view class="form">
+    <view class="form-item">
+      <text class="label">用户名</text>
+      <input class="input" placeholder="请输入用户名" value="{{username}}" bindinput="onUsernameInput" />
+    </view>
+    <view class="form-item">
+      <text class="label">密码</text>
+      <input class="input" placeholder="请输入密码" password="{{true}}" value="{{password}}" bindinput="onPasswordInput" />
+    </view>
+  </view>
+  <button class="btn-login" loading="{{loading}}" bindtap="onLogin">登 录</button>
+  <view class="quick-login">
+    <view class="quick-tip">演示账号快速填充：</view>
+    <view class="quick-btns">
+      <view class="quick-btn" bindtap="fillAdmin">管理员 admin / admin123</view>
+      <view class="quick-btn" bindtap="fillUser">普通用户 user / user123</view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,26 @@
+.login-wrap {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #ff6b35 0%, #ff8a5c 100%);
+  padding: 120rpx 60rpx 40rpx;
+  box-sizing: border-box;
+}
+.logo { text-align: center; font-size: 120rpx; }
+.title { text-align: center; color: #fff; font-size: 48rpx; font-weight: bold; margin-top: 20rpx; }
+.subtitle { text-align: center; color: rgba(255,255,255,0.85); margin-top: 12rpx; }
+.form { margin-top: 80rpx; background: #fff; border-radius: 16rpx; padding: 40rpx; }
+.form-item { margin-bottom: 36rpx; }
+.label { display: block; font-size: 26rpx; color: #666; margin-bottom: 12rpx; }
+.input { border-bottom: 1rpx solid #eee; padding: 16rpx 0; font-size: 30rpx; }
+.btn-login {
+  margin-top: 60rpx; background: #fff; color: #ff6b35;
+  font-weight: bold; border-radius: 50rpx; font-size: 32rpx;
+}
+.btn-login::after { border: none; }
+.quick-login { margin-top: 60rpx; color: rgba(255,255,255,0.9); }
+.quick-tip { font-size: 24rpx; margin-bottom: 16rpx; }
+.quick-btns { display: flex; flex-direction: column; gap: 16rpx; }
+.quick-btn {
+  background: rgba(255,255,255,0.2);
+  padding: 20rpx 30rpx; border-radius: 8rpx; font-size: 26rpx; text-align: center;
+}
+.quick-btn:active { background: rgba(255,255,255,0.35); }

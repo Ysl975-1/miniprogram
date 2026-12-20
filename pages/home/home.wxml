@@ -1,0 +1,33 @@
+<view class="wrap">
+  <scroll-view scroll-x="{{true}}" class="cat-scroll">
+    <view class="cat-list">
+      <view wx:for="{{categories}}" wx:key="*this"
+            class="cat-item {{(item === '全部' && activeCategory === 'all') || (item !== '全部' && item === activeCategory) ? 'cat-active' : ''}}"
+            data-cat="{{item}}" bindtap="selectCategory">
+        {{item}}
+      </view>
+    </view>
+  </scroll-view>
+
+  <view class="food-list">
+    <view wx:for="{{foods}}" wx:key="id"
+          wx:if="{{activeCategory === 'all' || item.category === activeCategory}}"
+          class="food-item card" data-id="{{item.id}}" bindtap="goDetail">
+      <view class="food-img">🍽️</view>
+      <view class="food-info">
+        <view class="food-name">{{item.name}}</view>
+        <view class="text-muted food-desc">{{item.desc}}</view>
+        <view class="flex-between" style="margin-top:auto;">
+          <view class="text-price price-big">{{item.priceText}}</view>
+          <view class="add-btn" data-id="{{item.id}}" catchtap="addToCart">+ 加入</view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="cart-fab" bindtap="goCart" wx:if="{{cartCount > 0}}">
+    <text>🛒</text>
+    <text class="cart-fab-count">{{cartCount}}</text>
+    <text class="cart-fab-label">查看购物车</text>
+  </view>
+</view>

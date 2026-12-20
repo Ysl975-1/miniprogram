@@ -1,0 +1,30 @@
+<view class="wrap" wx:if="{{food}}">
+  <view class="hero card">
+    <view class="hero-img">🍽️</view>
+    <view class="hero-info">
+      <view class="food-name">{{food.name}}</view>
+      <view class="food-category">{{food.category}}</view>
+      <view class="text-price price-big hero-price">{{food.priceText}}</view>
+      <view class="text-muted food-desc">{{food.desc}}</view>
+    </view>
+  </view>
+
+  <view class="section-title">🍲 材料组成</view>
+  <view class="ingredients card">
+    <view wx:for="{{food.ingredients}}" wx:key="name" class="ing-row">
+      <view class="ing-name">{{item.name}}</view>
+      <view class="ing-amount">{{item.amountText}}</view>
+    </view>
+  </view>
+
+  <view class="bottom-bar">
+    <view class="bar-cart" bindtap="goCart">
+      <text>🛒</text>
+    </view>
+    <view class="bar-add" bindtap="addToCart">加入购物车</view>
+  </view>
+</view>
+
+<view class="loading-wrap" wx:if="{{loading}}">
+  <view class="loading-text">加载中...</view>
+</view>

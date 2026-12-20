@@ -1,0 +1,35 @@
+<view class="wrap" wx:if="{{cart.length > 0}}">
+  <view class="card form-card">
+    <view class="form-row">
+      <text class="label">桌号</text>
+      <input class="input" placeholder="如 A1、12号桌" value="{{tableNo}}" bindinput="onTableNo" />
+    </view>
+    <view class="form-row">
+      <text class="label">备注</text>
+      <input class="input" placeholder="可选，如少辣" value="{{remark}}" bindinput="onRemark" />
+    </view>
+  </view>
+
+  <view class="cart-list">
+    <view wx:for="{{cart}}" wx:key="id" class="cart-item card">
+      <view class="item-name">{{item.name}}</view>
+      <view class="item-price">{{item.priceText}}</view>
+      <view class="qty-control">
+        <view class="qty-btn" data-id="{{item.id}}" data-delta="{{-1}}" bindtap="changeQty">-</view>
+        <text class="qty-num">{{item.quantity}}</text>
+        <view class="qty-btn" data-id="{{item.id}}" data-delta="{{1}}"  bindtap="changeQty">+</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="bottom-bar">
+    <view style="flex:1;">合计：<text class="text-price total-big">{{totalPriceText}}</text></view>
+    <view class="btn-submit" bindtap="submit">提交订单</view>
+  </view>
+</view>
+
+<view class="empty-wrap" wx:else>
+  <view class="empty-icon">🛒</view>
+  <view class="empty-text">购物车还是空的</view>
+  <view class="btn-go-home" bindtap="goHome">去订餐</view>
+</view>

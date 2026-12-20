@@ -1,0 +1,46 @@
+.wrap { padding: 20rpx; padding-bottom: 80rpx; }
+.header { padding: 30rpx; margin-bottom: 20rpx; }
+.admin-title { font-size: 36rpx; font-weight: bold; color: #ff6b35; }
+.admin-sub { font-size: 26rpx; color: #666; margin-top: 10rpx; }
+.filter-bar { display: flex; flex-direction: row; gap: 16rpx; margin-bottom: 20rpx; flex-wrap: wrap; }
+.filter-item {
+  padding: 14rpx 28rpx; background: #fff; border-radius: 30rpx;
+  font-size: 26rpx; color: #666; display: flex; align-items: center; gap: 8rpx;
+}
+.filter-active { background: #ff6b35; color: #fff; }
+.filter-count {
+  background: rgba(0,0,0,0.1); padding: 0 10rpx; border-radius: 20rpx; font-size: 22rpx;
+}
+.filter-active .filter-count { background: rgba(255,255,255,0.3); }
+
+.order-card { padding: 24rpx; margin-bottom: 20rpx; }
+.order-header { padding-bottom: 16rpx; border-bottom: 1rpx solid #f0f0f0; }
+.order-user { font-size: 30rpx; font-weight: bold; }
+.order-no { font-size: 22rpx; margin-top: 6rpx; }
+.order-status { padding: 6rpx 16rpx; border-radius: 30rpx; font-size: 22rpx; flex-shrink: 0; }
+.status-pending   { background: #fff3e0; color: #ff6b35; }
+.status-preparing { background: #e3f2fd; color: #1976d2; }
+.status-done      { background: #e8f5e9; color: #388e3c; }
+.status-cancelled { background: #ffebee; color: #c62828; }
+.order-body { padding: 16rpx 0; }
+.food-row { display: flex; flex-direction: row; padding: 4rpx 0; font-size: 26rpx; }
+.food-name { flex: 1; }
+.food-qty  { color: #999; margin-left: 20rpx; }
+.remark { margin-top: 12rpx; font-size: 24rpx; }
+.order-actions {
+  padding-top: 16rpx; border-top: 1rpx solid #f0f0f0;
+  display: flex; flex-direction: row; gap: 16rpx; flex-wrap: wrap; margin-top: 12rpx;
+}
+.act-btn { padding: 10rpx 30rpx; border-radius: 30rpx; font-size: 24rpx; }
+.act-primary { background: #ff6b35; color: #fff; }
+.act-danger  { background: #fff; color: #e53935; border: 1rpx solid #e53935; }
+
+.empty-wrap { display: flex; flex-direction: column; align-items: center; padding-top: 200rpx; }
+.empty-icon { font-size: 120rpx; opacity: 0.5; }
+.empty-text { color: #999; margin-top: 20rpx; }
+
+.logout-wrap { margin-top: 40rpx; text-align: center; }
+.btn-logout {
+  display: inline-block; padding: 20rpx 80rpx;
+  background: #fff; color: #e53935; border: 1rpx solid #e53935; border-radius: 50rpx;
+}

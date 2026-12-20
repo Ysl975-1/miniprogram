@@ -1,0 +1,22 @@
+.wrap { padding: 20rpx; }
+.order-card { padding: 24rpx; margin-bottom: 20rpx; }
+.order-header { padding-bottom: 16rpx; border-bottom: 1rpx solid #f0f0f0; }
+.order-no { font-size: 24rpx; color: #666; margin-bottom: 8rpx; }
+.order-status {
+  padding: 6rpx 16rpx; border-radius: 30rpx; font-size: 22rpx; flex-shrink: 0;
+}
+.status-pending   { background: #fff3e0; color: #ff6b35; }
+.status-preparing { background: #e3f2fd; color: #1976d2; }
+.status-done      { background: #e8f5e9; color: #388e3c; }
+.status-cancelled { background: #ffebee; color: #c62828; }
+.order-body { padding: 16rpx 0; }
+.food-row { display: flex; flex-direction: row; align-items: center; padding: 6rpx 0; font-size: 26rpx; }
+.food-name { flex: 1; }
+.food-qty  { color: #999; margin: 0 20rpx; }
+.food-price { color: #333; width: 160rpx; text-align: right; }
+.order-footer {
+  padding-top: 16rpx; border-top: 1rpx solid #f0f0f0; margin-top: 12rpx;
+}
+.empty-wrap { display: flex; flex-direction: column; align-items: center; padding-top: 200rpx; }
+.empty-icon { font-size: 120rpx; opacity: 0.5; }
+.empty-text { color: #999; margin-top: 20rpx; }

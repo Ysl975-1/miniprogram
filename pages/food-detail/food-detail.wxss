@@ -1,0 +1,100 @@
+.wrap { padding: 20rpx 20rpx 180rpx; }
+
+.hero {
+  display: flex;
+  flex-direction: row;
+  padding: 30rpx;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+
+.hero-img {
+  width: 160rpx;
+  height: 160rpx;
+  background: #fff4ee;
+  border-radius: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 80rpx;
+  margin-right: 30rpx;
+  flex-shrink: 0;
+}
+
+.hero-info { flex: 1; display: flex; flex-direction: column; }
+
+.food-name { font-size: 40rpx; font-weight: bold; color: #222; }
+.food-category { font-size: 24rpx; color: #ff6b35; margin-top: 8rpx; }
+.hero-price { margin-top: 12rpx; font-size: 44rpx; }
+.food-desc { margin-top: 12rpx; font-size: 26rpx; line-height: 1.5; }
+
+.section-title {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #222;
+  margin: 30rpx 0 16rpx;
+}
+
+.ingredients { padding: 10rpx 30rpx; }
+
+.ing-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.ing-row:last-child { border-bottom: none; }
+
+.ing-name { font-size: 28rpx; color: #333; }
+.ing-amount { font-size: 28rpx; color: #ff6b35; font-weight: 500; }
+
+.loading-wrap {
+  display: flex;
+  justify-content: center;
+  padding-top: 200rpx;
+}
+.loading-text { color: #999; font-size: 28rpx; }
+
+.bottom-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 110rpx;
+  background: #fff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0 30rpx;
+  border-top: 1rpx solid #eee;
+  padding-bottom: env(safe-area-inset-bottom);
+  z-index: 100;
+}
+
+.bar-cart {
+  width: 80rpx;
+  height: 80rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40rpx;
+  margin-right: 20rpx;
+  background: #fff4ee;
+  border-radius: 50%;
+}
+
+.bar-add {
+  flex: 1;
+  height: 80rpx;
+  background: #ff6b35;
+  color: #fff;
+  border-radius: 40rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30rpx;
+  font-weight: 500;
+}

@@ -1,0 +1,28 @@
+<view class="wrap">
+  <block wx:if="{{orders.length > 0}}">
+    <view wx:for="{{orders}}" wx:key="orderNo" class="order-card card">
+      <view class="order-header flex-between">
+        <view>
+          <view class="order-no">订单号：{{item.orderNo}}</view>
+          <view class="text-muted">{{item.createTime}} · 桌号 {{item.tableNo}}</view>
+        </view>
+        <view class="order-status status-{{item.status}}">{{item.statusText}}</view>
+      </view>
+      <view class="order-body">
+        <view wx:for="{{item.items}}" wx:for-item="food" wx:key="id" class="food-row">
+          <text class="food-name">{{food.name}}</text>
+          <text class="food-qty">×{{food.quantity}}</text>
+          <text class="food-price">{{food.subtotalText}}</text>
+        </view>
+      </view>
+      <view class="order-footer flex-between">
+        <view wx:if="{{item.remark}}" class="text-muted">备注：{{item.remark}}</view>
+        <view class="text-price">合计 {{item.totalPriceText}}</view>
+      </view>
+    </view>
+  </block>
+  <view class="empty-wrap" wx:else>
+    <view class="empty-icon">📋</view>
+    <view class="empty-text">还没有订单，去订餐吧～</view>
+  </view>
+</view>
